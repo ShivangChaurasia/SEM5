@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multi Route</title>
+</head>
+<body>
+<h2>Please Click Buttons to Call Routes------>>></h2>
+<button onclick="callRoute('/home')">Home</button>
+<button onclick="callRoute('/about')">About</button>
+<button onclick="callRoute('/contact')">Contact</button>
+<p id="output"></p>
+<script>
+    function callRoute(routeName) {
+        fetch(routeName)
+            .then(res => res.text())
+            .then(data => {
+                document.getElementById("output").innerText = data;
+            });
+    }
+</script>
+</body>
+</html>

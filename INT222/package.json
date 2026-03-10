@@ -1,0 +1,23 @@
+{
+  "name": "int222",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "lodash": "^4.17.21",
+    "mongoose": "^9.0.1",
+    "nodemon": "^3.1.10"
+  },
+  "devDependencies": {
+    "module": "^2.0.0"
+  }
+}
